@@ -1,0 +1,3 @@
+/home/perseus/projects/gcc-practice/build/CMakeFiles/app.dir
+/home/perseus/projects/gcc-practice/build/CMakeFiles/edit_cache.dir
+/home/perseus/projects/gcc-practice/build/CMakeFiles/rebuild_cache.dir
